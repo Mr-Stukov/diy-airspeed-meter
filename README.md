@@ -4,6 +4,8 @@ A simple handheld airspeed meter built from an ESP32, an MS4525DO differential p
 
 ▶️ **Watch the build video on YouTube:** https://www.youtube.com/watch?v=IFCskbpM5aY
 
+[![DIY Airspeed Meter video](https://img.youtube.com/vi/IFCskbpM5aY/maxresdefault.jpg)](https://www.youtube.com/watch?v=IFCskbpM5aY)
+
 ![Full wiring diagram](images/full_wiring_diagram.png)
 
 ## Parts
