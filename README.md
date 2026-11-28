@@ -2,6 +2,10 @@
 
 A simple handheld airspeed meter built from an ESP32, an MS4525DO differential pressure sensor with a pitot tube, and a 0.96" OLED screen. I built it to check a leaf blower that claims 200 mph on the box.
 
+▶️ **Watch the build video on YouTube:** https://www.youtube.com/watch?v=IFCskbpM5aY
+
+[![DIY Airspeed Meter video](https://img.youtube.com/vi/IFCskbpM5aY/maxresdefault.jpg)](https://www.youtube.com/watch?v=IFCskbpM5aY)
+
 ![Full wiring diagram](images/full_wiring_diagram.png)
 
 ## Parts
